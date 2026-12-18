@@ -61,5 +61,3 @@ pip install -r requirements.txt
 | `POST /api/courses/<course_id>/reviews` | Submit a review (`{"rating": 4.5, "tag": "clear_lectures"}`) |
 | `POST /api/courses/<course_id>/reset_budget` | Start a new semester budget and clear the cache |
 | `GET /api/courses/<course_id>/compare` | DP output plus raw ground truth |
-
-> **Demo only:** `/compare` and the dashboard's raw-value panel return exact statistics and must be disabled in any real deployment. `reset_budget` must be restricted to administrators, since anyone who can reset a budget can undo the ledger.
